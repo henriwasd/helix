@@ -1,0 +1,6 @@
+# Ignorar tudo por padrão
+*
+
+# Permitir apenas arquivos de configuração TOML e o próprio gitignore
+!*.toml
+!.gitignore
