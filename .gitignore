@@ -1,6 +1,12 @@
 # Ignorar tudo por padrão
 *
 
-# Permitir apenas arquivos de configuração TOML e o próprio gitignore
+# Permitir arquivos de configuração do Helix
 !*.toml
 !.gitignore
+
+# Permitir scripts de automação e documentação
+!*.ps1
+!*.sh
+!*.bat
+!*.md
